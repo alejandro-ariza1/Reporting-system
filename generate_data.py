@@ -2,6 +2,8 @@ import pandas as pd
 import random
 from datetime import datetime, timedelta
 
+#CREATES DATA AT RANDOM FROM THE CHOICES BELOW
+
 products = [
     ("Laptop", "Electronics", 800),
     ("Headphones", "Electronics", 50),
